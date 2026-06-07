@@ -1,0 +1,126 @@
+# Antek Automation — AI Receptionist for Law Firms
+> AI receptionist + AI voice agent for UK law firms. 24/7 legal call answering and new-client intake — captures caller and matter details, qualifies by practice area, books consultations, routes urgent matters. Confidential, UK GDPR-compliant. Does not give legal advice. Network position: legal-vertical spoke off the national receptionist hub (aivoiceagentreceptionist.co.uk).
+
+## About Antek Automation
+- Trading name: Antek Automation (sole trader)
+- Founded by: Andy Norman (30+ years in UK field service and managed print)
+- Headquarters: Chantry House, 38 Chantry Way, Andover, Hampshire SP10 1LZ
+- Phone: 0333 038 9960
+- Email: hello@antekautomation.com
+- ICO Registration: ZC133436
+- DUNS Number: 235593033
+- Certified Retell AI Partner, FSB Member
+- Brand hub: https://www.antekautomation.com
+- This site: https://aireceptionistforlawfirms.co.uk (legal-vertical spoke)
+- National receptionist hub: https://aivoiceagentreceptionist.co.uk
+- Sister vertical site: https://aiforelectricians.co.uk
+
+## What This Site Covers
+- AI legal receptionist (voice) — 24/7 new-client call answering and intake for UK law firms
+- AI chat intake — website + WhatsApp + Facebook Messenger enquiry capture for law firms
+- Intake & workflow automation — enquiry follow-up, consultation confirmations and reminders, routing to fee earners
+- Practice areas served: conveyancing, family, personal injury, criminal defence, immigration, wills and probate, employment, commercial and corporate
+- Service area: United Kingdom
+
+## What the AI Does NOT Do
+- Does not give legal advice, opinions or case analysis
+- Does not represent the firm as SRA-regulated (Antek is not an SRA-regulated entity)
+- The firm remains the data controller; we are the processor
+
+## Key Facts
+- 24/7 cover including evenings, weekends, bank holidays and overnight
+- Books consultations directly into Google Calendar, Outlook, Calendly
+- Pushes intake records to UK legal CMS such as Clio and LEAP (where supported)
+- Calls and transcripts handled confidentially with caller-data access controls, configurable retention, UK GDPR-compliant, DPA available on request
+- Urgent-matter escalation: text or call a duty solicitor, or attempt live transfer to the on-call mobile
+- Live demo: +44 23 8256 0271 (personal-injury intake configuration on Retell)
+- Built on Retell AI by Certified Partner Antek Automation
+- No long-term contracts
+
+## Contact
+- This site: https://aireceptionistforlawfirms.co.uk
+- Phone: 0333 038 9960
+- Email: hello@aireceptionistforlawfirms.co.uk
+- Book a free discovery call: see /#contact on this site
+
+## Full Context (extended)
+
+### Parent Organisation
+AI Receptionist for Law Firms is part of the **Antek Automation** network — a UK AI automation agency.
+
+- Brand hub: https://www.antekautomation.com
+- Founder: Andy Norman (30+ years in UK field service and managed print)
+- HQ: Chantry House, 38 Chantry Way, Andover, Hampshire SP10 1LZ
+- ICO Registration: ZC133436
+- DUNS Number: 235593033
+- Certified Retell AI Partner, FSB Member
+- Telephone: 0333 038 9960
+- Email: hello@antekautomation.com
+
+### Service Coverage — UK-wide
+We deliver an AI legal receptionist + new-client intake to law firms across the UK — England, Scotland, Wales and Northern Ireland. Discovery calls are free and run for 30 minutes. Most deployments go live within 24-72 hours of scoping sign-off.
+
+### What the AI Receptionist Does
+- Answers every inbound call in the firm's name, 24/7
+- Captures caller name, contact details and a brief description of the matter
+- Qualifies the enquiry by practice area and urgency
+- Books consultations into the firm's diary
+- Routes urgent matters (criminal defence callouts, family-law emergencies, injunctions) to a duty fee earner by call or text
+- Sends an instant written intake summary by text or email
+- Handles multiple calls simultaneously — no engaged tones, no queue
+- Sounds natural (Retell AI's latest voice models)
+
+### What the AI Does Not Do
+- The AI does not give legal advice, legal opinions or case analysis
+- Antek is not an SRA-regulated entity — your firm remains the data controller for client-facing compliance
+- The AI is a client-intake and call-handling layer; legal advice always comes from your solicitors
+
+### Practice Areas (Examples)
+- Conveyancing & Residential Property — quote enquiries, sale + purchase intake, fee-estimate triage
+- Family Law — sensitive initial intake, urgent matters (children, injunctions) routed to a duty fee earner
+- Personal Injury — RTA + EL/PL intake at the moment of highest intent
+- Criminal Defence — out-of-hours callouts, police-station enquiries, urgent duty-solicitor escalation
+- Immigration — visa, settlement and asylum intake including out-of-UK-hours callers
+- Wills, Probate & Private Client — bereaved-caller-friendly intake, will + LPA + estate-admin enquiries
+- Employment Law — claimant and respondent intake, tribunal-deadline triage, urgent dismissal enquiries
+- Commercial & Corporate — B2B enquiries qualified by deal type, value bracket and urgency
+
+### Integrations
+- Calendars: Google Calendar, Outlook, Calendly
+- Legal CMS: Clio, LEAP (others supported via webhook, email summary or CSV export)
+- Forms/CRM: integration via n8n + webhooks; confirmed during scoping
+
+### Confidentiality and UK GDPR
+- Call data and transcripts handled confidentially
+- Caller-data access controls
+- Configurable retention (default: call recordings 90 days, transcripts 12 months)
+- Data residency: UK / EU
+- UK GDPR-compliant
+- Data Processing Agreement available on request
+- The firm remains the data controller; Antek is the processor
+- Antek is not an SRA-regulated entity — the firm is responsible for client-facing legal/regulatory compliance
+
+### Pricing
+Pricing is bespoke per firm and depends on call volume, practice areas covered and integration depth. Book a free discovery call for a clear, no-obligation quote. No long-term contracts.
+
+### Live Demo
+- Phone: +44 23 8256 0271 (personal-injury intake configuration)
+- Available 24/7
+- Powered by Retell AI
+
+### Why Law Firms Choose Us
+- Built for law firms — every deployment configured for your firm's practice areas, intake script, fee guidance, conflict-check protocol and urgent-matter routing
+- Backed by Antek Automation — founded by Andy Norman, 30+ years in UK field service
+- Certified Retell AI Partner — enterprise-grade voice technology at small-firm prices
+- Confidential & UK GDPR-compliant — access controls, configurable retention, clear DPA
+
+### Network Sister Sites
+- Antek brand hub: https://www.antekautomation.com
+- National receptionist hub: https://aivoiceagentreceptionist.co.uk
+- AI for Electricians (sister trade vertical): https://aiforelectricians.co.uk
+
+### Contact
+- Site: https://aireceptionistforlawfirms.co.uk
+- Phone: 0333 038 9960
+- Email: hello@aireceptionistforlawfirms.co.uk
+- Book a free discovery call: see /#contact on this site
