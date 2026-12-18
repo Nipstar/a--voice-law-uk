@@ -33,7 +33,7 @@
 - Pushes intake records to UK legal CMS such as Clio and LEAP (where supported)
 - Calls and transcripts handled confidentially with caller-data access controls, configurable retention, UK GDPR-compliant, DPA available on request
 - Urgent-matter escalation: text or call a duty solicitor, or attempt live transfer to the on-call mobile
-- Live demo: +44 23 8256 0271 (personal-injury intake configuration on Retell)
+- Live demo (in the browser): https://www.antekautomation.com/demo/solicitors?from=aireceptionistforlawfirms.co.uk
 - Built on Retell AI by Certified Partner Antek Automation
 - No long-term contracts
 
